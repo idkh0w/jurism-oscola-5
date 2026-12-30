@@ -1,0 +1,62 @@
+﻿OSCOLA 5 for Jurism  |  v1.0.0
+English quick start  •  中文说明请打开 START-HERE-zh.html
+
+Extract this ZIP before installing. Choose ONE option.
+This is an unofficial CSL-M style for Jurism. Try it on a copy of your document.
+
+A. Quick install (one file)
+
+1. In Jurism, open Edit > Preferences > Cite > Styles.
+   Click + and select jm-oscola-5-portable.csl.
+2. In Word, open Document Preferences in the Jurism toolbar.
+   Choose JM OSCOLA 5 Portable (CSL-M) and click Refresh.
+3. Check the jurisdiction field in each case, statute and regulation.
+   Choose Malaysia for Malaysian items. A blank jurisdiction can default to US.
+
+B. Modular install (recommended for international law)
+
+1. In Jurism, go to Edit > Preferences > Advanced > Files and Folders
+   and click Show Data Directory. Keep the directory open and quit Jurism.
+2. In that directory, open or create the folder named style-modules.
+   Copy the eight files ending in -oscola5jm.csl from the supplied
+   style-modules folder into it. Keep other files in place.
+   Do not nest the folders or add those eight files via the Styles panel.
+3. Restart Jurism. In Cite > Styles, click + and install
+   jm-oscola-5-modular.csl.
+4. In Word, choose JM OSCOLA 5 Modular (CSL-M) under Document Preferences,
+   then click Refresh. Use the same setup on each computer.
+
+Test a footnote (fictional data)
+
+Create one Case item. Choose Malaysia and enter Tan v Lim as the case
+name, Tan as the short title, CA as the court, 2023 as the year decided,
+2 as the reporter volume, MLJ as the reporter and 25 as the first page.
+In the Word citation dialog, select Paragraph and enter 34, 39, 43-47.
+For the next footnote, use the same record and enter 120-123.
+
+1   Tan v Lim [2023] 2 MLJ 25 (CA) [34], [39], [43]–[47].
+2   Tan (n 1) [120]–[123].
+
+The case names should be italicised. Cross-references depend on the
+actual first footnote number. Use Section for s 14(1) and Article for art 5.
+Enter just the number. Do not also enter the same pinpoint in the item.
+
+Portable users
+
+For an unreported ICJ judgment, enter the full reference, such as
+ICJ Case No 164, in Reporter. Leave the docket number, volume and page
+empty. For a US Supreme Court decision reported in US, leave Court empty
+when the court should not be printed. Modular mode can use those court IDs.
+
+Before submission
+
+Check law report abbreviations, dates, courts and pinpoints against your
+sources. The combined list needs manual separation into tables and a
+bibliography if required. Menu labels may vary. The Windows Jurism and
+Word combination has not been tested end to end. The older CSL-M schema
+flags the retained licence wording and the document and event-title fields.
+
+Based on Arda Sezer's OSCOLA style with CSL-M and jurisdiction adaptations.
+https://github.com/hasezer/Oscola-5-EU-Law-csl
+Distributed for non-commercial use under CC BY-NC-SA 4.0. See LICENSE.md.
+This community project has no affiliation with Oxford or Jurism.

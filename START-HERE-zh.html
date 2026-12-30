@@ -1,0 +1,224 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JM OSCOLA 5 · 中文安装与录入指南</title><style>*{box-sizing:border-box}
+body{margin:0;color:#172839;background:#f2f5f6;font:16px/1.75 'Segoe UI','Microsoft YaHei',sans-serif}
+main{background:white;margin:0 auto;max-width:1030px;padding:clamp(16px,5vw,62px);border-top:7px solid #13565b}
+aside{color:#176462;font-size:14px;font-weight:650;letter-spacing:.085em}
+h1,h2,h3{line-height:1.35;color:#0f344a}h1{font-size:2em;margin:.4em 0}
+h2{margin-top:2em;padding-top:.65em;border-top:2px solid #b9d7d3;font-size:1.45em}
+h3{margin-top:1.7em;color:#176462;font-size:1.14em}
+a{color:#135879;text-underline-offset:3px}code{font:.95em/1.65 Consolas,monospace;background:#edf3f5;padding:.09em .3em;overflow-wrap:anywhere;border-radius:4px}
+table{width:100%;border-collapse:collapse;font-size:.94em}td,th{text-align:left;vertical-align:top;padding:9px 12px;overflow-wrap:anywhere;border-bottom:1px solid #d6dfe3}
+th{background:#11364a;color:white;font-weight:600}
+tr:nth-child(even){background:#f3f8f7}td:first-child{min-width:7em} .sample td:first-child,.sample th:first-child{min-width:4em;width:4em}
+.sample td:nth-child(2){font:1.14em/1.55 Georgia,serif}li{margin:.4em 0}ul,ol{padding-left:1.65em}
+nav{display:flex;gap:1.1em;flex-wrap:wrap;margin:1.25em 0 .7em;border-left:3px solid #287d78;background:#eff6f6;padding:.75em 1em;font-size:.91em}
+@media(max-width:540px){td,th{padding:6px}body{font-size:14px}td:first-child{min-width:4em}}
+@media print{body{font-size:10pt;background:white}main{padding:0}nav{display:none}tr{break-inside:avoid}h2,h3{break-after:avoid}}</style></head><body><main><aside>JURISM　/　OSCOLA 5　/　CSL-M　　 2026.12</aside><h1 id="在-jurism-中使用-oscola-5">在 Jurism 中使用 OSCOLA 5</h1><nav><a href="#sec1">1　安装</a><a href="#sec2">2　试引</a><a href="#sec3">3　马来西亚</a><a href="#sec4">4　其他法域</a><a href="#sec5">5　测试输出</a><a href="#sec6">6　来源与移除</a></nav>
+<p><strong>适合写马来西亚法与国际法论文。</strong> 本包提供两种安装方式。原有 CSL 版可保留。切换样式不会替你填充或更改库内资料。当前版本为非官方改编，供 Jurism 使用。</p>
+<h2 id="sec1">1　选择一种安装方式</h2>
+<h3 id="a-模块版-推荐">A　模块版　推荐</h3>
+<ol type="1">
+<li>解压整个 ZIP。打开 Jurism，进入 <strong>Edit → Preferences → Advanced → Files and Folders → Show Data Directory</strong>。菜单名称可能随版本变化。打开数据目录后退出 Jurism。</li>
+<li>在数据目录里找到或新建 <code>style-modules</code>。把压缩包同名目录里的 <strong>8 个 <code>juris-…-oscola5jm.csl</code> 文件</strong>直接复制进去。保留目录中其他文件。不要嵌套两层 <code>style-modules</code>，也不要把这 8 个模块逐个加入 Styles。</li>
+<li>重新启动 Jurism。在 <strong>Edit → Preferences → Cite → Styles → +</strong> 选取 <code>jm-oscola-5-modular.csl</code>。</li>
+<li>打开 Word 文档副本，在 Jurism 引注插件的 <strong>Document Preferences</strong> 选择 <strong>JM OSCOLA 5 Modular (CSL-M)</strong>，再按 <strong>Refresh</strong>。</li>
+</ol>
+<h3 id="b-单文件版-适合暂时不方便复制模块的电脑">B　单文件版　适合暂时不方便复制模块的电脑</h3>
+<p>通过 Styles 的 <strong>+</strong> 直接安装 <code>jm-oscola-5-portable.csl</code>，在 Word 选择 <strong>JM OSCOLA 5 Portable (CSL-M)</strong>。本版将法域规则写在一个样式里，不需要操作数据目录。两种安装方式使用不同的样式 ID。</p>
+<ul>
+<li><strong>未刊 ICJ 裁判</strong>在 Reporter 填完整的 <code>ICJ Case No 164</code>，留空 Docket Number、卷号和页码。</li>
+<li><strong>美国最高法院判例</strong>使用 US 报告系列且无需显示法院时，请留空 Court。上述两个例子在模块版可以用法院代码识别。</li>
+</ul>
+<p><strong>迁移旧文档时先检查 Jurisdiction。</strong> 在判例、法令及法规条目中选择对应法域。下表的代码用于核对导出的数据，界面里优先从下拉列表选择相应名称。引擎可能把留空的法律条目当作美国资料。若两台电脑共同编辑文档，两台都须安装所选版本所需的文件。</p>
+<h2 id="sec2">2　两分钟试引</h2>
+<p>在新文档里用同一条 <strong>Case</strong> 记录插入两次引注。下面是虚构的排版例子。</p>
+<table>
+<thead>
+<tr class="header">
+<th>Jurism 字段</th>
+<th>输入内容</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Jurisdiction · Court</td>
+<td>Malaysia（<code>my</code>） · <code>CA</code></td>
+</tr>
+<tr class="even">
+<td>Case Name · Short Title</td>
+<td><code>Tan v Lim</code> · <code>Tan</code></td>
+</tr>
+<tr class="odd">
+<td>Date Decided · Reporter Volume</td>
+<td><code>2023</code> · <code>2</code></td>
+</tr>
+<tr class="even">
+<td>Reporter · First Page</td>
+<td><code>MLJ</code> · <code>25</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>脚注 1 选 <strong>Paragraph</strong>，输入 <code>34, 39, 43-47</code>。预期为 <em>Tan v Lim</em> [2023] 2 MLJ 25 (CA) [34], [39], [43]–[47].</li>
+<li>脚注 2 重新选择同一条记录，输入 <code>120-123</code>。预期为 <em>Tan</em> (n 1) [120]–[123].</li>
+</ul>
+<p>实际英文脚注以英文句号结尾。既有的 <code>[42], [45]</code> 或 <code>[120]–[123]</code> 可保留。重复引注用原库记录，脚注号由插件根据文档重算。第五版不使用 <em>ibid</em>。</p>
+<p><strong>进一步确认模块已加载</strong>　用测试条目选择 United Nations（<code>un.int</code>），Court 选 International Court of Justice（<code>icj</code>），Docket Number 填 <code>164</code>，Date Decided 填 <code>30 April 2024</code>。Reporter、卷号与起页留空。模块版应出现 <code>ICJ Case No 164 (30 April 2024)</code>。若仍出现法院代码或完整法院名，核对 Word 的样式、文件夹层级和文件名，退出并重新启动 Jurism。测试日期及案号只用于检查模块。</p>
+<h2 id="sec3">3　马来西亚法</h2>
+<table>
+<thead>
+<tr class="header">
+<th>资料</th>
+<th>录入方法</th>
+<th>输出示意</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MLJ、CLJ、MLRA、MLRH</td>
+<td>用 Case，按报告分别填写年份、卷、系列、起页、法院。已刊载判例省去普通案卷号。</td>
+<td><em>Counsel v Board</em> [2025] 4 CLJ 104 (FC) [8].</td>
+</tr>
+<tr class="even">
+<td>MLJU</td>
+<td>Reporter 填 MLJU，First Page 填编号，留空卷号。</td>
+<td><em>State v B</em> [2024] MLJU 600 (HC) [111]–[117].</td>
+</tr>
+<tr class="odd">
+<td>未刊判决</td>
+<td>录入 Court、Docket Number 和完整 Date Decided。留空卷号、系列和起页。</td>
+<td><em>Rahim v Chan</em> (HC, WA-22-100-01/2024, 3 September 2024) [19].</td>
+</tr>
+<tr class="even">
+<td>Syariah 判例</td>
+<td>按原报告输入系列和法院。州属需要区分时，在法院名称中注明。</td>
+<td><em>A v C</em> [2024] 1 JH 78 (Syariah Appeal Court) 78.</td>
+</tr>
+<tr class="odd">
+<td>宪法 · 联邦法令</td>
+<td>用 Statute。Name of Act 可含年份。若要显示法令号，在 Public Law Number 填 <code>Act 611</code>。</td>
+<td>Federal Constitution, art 5(1).</td>
+</tr>
+<tr class="even">
+<td>州法令</td>
+<td>在 Name of Act 里保留标题中的州名和年份。</td>
+<td>Example Enactment (Selangor) 2020, s 8(2).</td>
+</tr>
+<tr class="odd">
+<td>附属立法</td>
+<td>用 Regulation。Public Law Number 填完整刊宪编号。把实际格式的字母、括号与编号一起输入。</td>
+<td>Sample Regulations 2024, PU (A) 21/2024, reg 3(2).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>年份</strong>　已刊判例的报告年份与判决年份不同时，可在 Year As Vol. 填纯年份，或用 Date Published 指明报告日期。两者均有时先取 Year As Vol.。缺少两者时用 Date Decided。旧数据也可直接在 Reporter Volume 填 <code>[2023] 2</code> 或 <code>(1988) 164</code>，此时不要再填 Year As Vol.。法律全名若已含年份且以文字或括号结尾，应检查是否重复显示年份。</p>
+<p><strong>法院和简称</strong>　Court 按实际情况填 FC、CA、HC 或准确法院名。不会由 MLJ 等系列推断法院或案件的审级。Short Title 只输入简称，不加引号。法令号应包含 <code>Act</code>，不加外围括号。联邦与州、民事与伊斯兰法资料共享马来西亚模块，具体州名、法院名和报告缩写均来自条目。</p>
+<table>
+<thead>
+<tr class="header">
+<th>插入脚注时的定位类型</th>
+<th>输入示例</th>
+<th>显示</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>判例 Paragraph</td>
+<td><code>34, 39, 43-47</code></td>
+<td>[34], [39], [43]–[47]</td>
+</tr>
+<tr class="even">
+<td>判例 Page</td>
+<td><code>78</code></td>
+<td>78</td>
+</tr>
+<tr class="odd">
+<td>法令 Section</td>
+<td><code>91(1)(g)</code></td>
+<td>s 91(1)(g)</td>
+</tr>
+<tr class="even">
+<td>宪法或条约 Article</td>
+<td><code>5(1)</code> 或 <code>7-9</code></td>
+<td>art 5(1) 或 arts 7–9</td>
+</tr>
+<tr class="odd">
+<td>附属立法 Section</td>
+<td><code>3(2)</code></td>
+<td>reg 3(2)</td>
+</tr>
+<tr class="even">
+<td>规则 Rule</td>
+<td><code>7(2)</code></td>
+<td>r 7(2)</td>
+</tr>
+</tbody>
+</table>
+<p>一般在 Word 的引注对话框选定位类型并输入具体数字。请避免同时在库记录的 Section 与 Word 填写相同条号。Jurism 可能合并两者。复杂的复合条文、判词和个别法官意见需核对预览，必要时用 Suffix 补充。</p>
+<h2 id="sec4">4　英国、欧盟、国际法与美国</h2>
+<table>
+<thead>
+<tr class="header">
+<th>模块及代码</th>
+<th>关键字段与适用范围</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>英国 <code>gb</code></td>
+<td>Case 的 Docket Number 可填完整中立引注 <code>[2008] UKHL 13</code>，或填数字 <code>13</code> 并录入年份和 Court <code>UKHL</code>。另填报告卷、系列、起页。没有中立引注时留空 Docket Number。Statute 与 Regulation 可用。例如 Public Law Number 填 <code>SI 2023/100</code>。</td>
+</tr>
+<tr class="even">
+<td>欧盟 <code>eu.int</code></td>
+<td>Statute 用 Code、Code Number，Regulation 用 Reporter、Volume。旧 OJ 例为 <code>OJ</code>、<code>L192</code>、Pages <code>27</code>。适用 2023 年 10 月 1 日后按日期编排的 L 系列时，填 <code>OJ</code>、<code>L</code>、完整 Date Published，留空 Pages。未填发布日期时使用 Date Enacted。</td>
+</tr>
+<tr class="odd">
+<td>欧盟法院 <code>eu.int:cjeu</code></td>
+<td>Docket Number 包含 <code>Case C-403/03</code>，Reporter 填 <code>EU:C:2005:446</code>。不要重复写入案名。模块文件名中的 <code>+</code> 必须保留。</td>
+</tr>
+<tr class="even">
+<td>联合国法院 <code>un.int</code></td>
+<td>ICJ、PCIJ 已刊裁判的 Case Name 包含案名及当事方。Supp. Name 对应 <code>genre</code>，如 <code>(Merits) (Judgment)</code>。没有该字段时可试在 Extra 单独一行填 <code>Genre: (Judgment)</code> 并核对预览。Reporter 填 <code>ICJ Rep</code>，另填报告年份、起页。PCIJ 可在 Reporter 填含系列及编号的完整字样。未刊 ICJ 见上方试引。</td>
+</tr>
+<tr class="odd">
+<td>国际刑事法院 <code>icc.int</code></td>
+<td>在 Docket Number 输入完整案号（含 ICC），Supp. Name 输入带括号的裁判类型，填完整裁判日期。</td>
+</tr>
+<tr class="even">
+<td>欧洲人权法院 <code>coe.int</code></td>
+<td>Docket Number 只填 <code>1234/01</code>。Supp. Name 可用 <code>(Judgment) [GC]</code>，按实际情况填写。若 Reporter 中已有 <code>App No 1234/01</code>，留空 Docket Number。</td>
+</tr>
+<tr class="odd">
+<td>美国 <code>us</code></td>
+<td>支持常见已刊判例。输入卷、报告系列、起页、年份及必要的法院简称。页码定位放在年份括号之前。各州法院和报告系列需自行核对。</td>
+</tr>
+</tbody>
+</table>
+<p>以上 7 个模块加马来西亚模块共 8 个。其他法域使用通用规则，需按当地权威来源核对。判例表中的案名用正体。所有模块都不负责查证案名、案号、年份、判例效力或条约状态。</p>
+<h3 id="条约联合国文件及学术资料">条约、联合国文件及学术资料</h3>
+<ul>
+<li><strong>Treaty</strong>　Date Adopted 是通过日，Date Opened 是开放签署日，Date Signed 是签署日，Date In Force 是生效日。Volume、Reporter、Pages 可分别填 <code>1833</code>、<code>UNTS</code>、<code>3</code>。Short Title 可填 <code>UNCLOS</code>。首次加简称，再引为 <code>UNCLOS, art 101.</code>。旧 Zotero 样式使用过不同的日期映射，迁移后请核对。未生效的条约仅在确认后填 <code>Status: not yet in force</code>，同日通过与生效等合并措辞应复查。</li>
+<li><strong>联合国文件</strong>　决议可用 Document 对应的 <code>document</code> 记录录入标题、完整日期及 <code>number</code>，例如 <code>UN Doc S/RES/1373</code>。如界面无编号栏，可试在 Extra 单独一行填 <code>Number: UN Doc S/RES/1373</code>。不同版本导出字段可能有差异，确认预览包含编号。</li>
+<li><strong>书籍与期刊</strong>　沿用修订版的二手文献规则。初版留空 Edition，后续版次填数字。期刊有卷号时用圆括号年份，无卷号时用方括号年份。只有每期独立起页时才填 Issue。Journal Abbr、出版社与作者拼写须核对。</li>
+<li><strong>网站</strong>　网页优先用纯编号 DOI。普通网址保留访问日期。永久链接按规定清空 Accessed。电子版书刊的数据库链接通常无需显示。</li>
+<li><strong>文末列表</strong>　样式输出一份按资料类型排序的列表。独立的 Table of Cases、Table of Legislation 与引用所在的正文页码须在定稿副本另行整理。检查重复作者的破折号后是否多了逗号、同一脚注内多部作品的后续回指，以及自动缩写的页码范围。</li>
+</ul>
+<h2 id="sec5">5　验证范围</h2>
+<ul>
+<li>在独立环境加载 Jurism 6.0.20 源码中的 citeproc-js 1.4.61，用与客户端一致的文件名查找规则读取模块。对每个模块做了独立替换测试，确认 8 个法域的对应宏均被调用。另用 citeproc-js 2.5.0 复测。</li>
+<li>两个引擎各输出 <strong>143 组脚注、126 条书目或表项</strong>。同一版本在两个引擎的 HTML 结果一致。对其中 89 组脚注逐字比对预期，并检查模块版的 RTF 输出。测试数据中包含虚构资料，不可直接作为论文引证。</li>
+<li>用完全相同的输入比较两种版本，有 3 组脚注结果不同，涉及美国最高法院代码和未刊 ICJ 裁判。依第 1 节 B 的方法改填单文件版的字段后，全部 143 组脚注和 126 条书目或表项与模块版相同。</li>
+<li>10 个样式与模块文件都能解析为 XML，样式 ID 唯一，宏引用完整。<strong>未通过旧版 CSL-M 仓库的全部严格校验</strong>。该校验要求固定的 CC BY-SA 3.0 许可文本，并不接受主样式中的 <code>document</code> 类型与 <code>event-title</code> 字段。这里保留原许可说明及已通过引擎测试的字段。不同客户端仍可能提示样式校验警告。</li>
+<li>未在 Windows 的 Jurism 与 Word 图形界面联机试装。未测试不同电脑上的简称数据库、特定语言设置或全部字段导入方式。首次使用请在副本上验证。</li>
+</ul>
+<h3 id="模块版的实际引擎输出">模块版的实际引擎输出</h3>
+<p>下列脚注编号来自测试文档，展示首次引注、再次引注和不同法域的格式。</p>
+<table class="sample"><thead><tr><th>脚注</th><th>生成内容</th></tr></thead><tbody><tr><td>1</td><td><i>Arrest Warrant of 11 April 2000 (DRC v Belgium)</i> (Judgment) [2002] ICJ Rep 3 [54].</td></tr><tr><td>2</td><td><i>Arrest Warrant</i> (n 1) [59].</td></tr><tr><td>7</td><td><i>Corr v IBC Vehicles Ltd</i> [2008] UKHL 13, [2008] 1 AC 884 [10].</td></tr><tr><td>10</td><td>Case C-403/03 <i>Schempp v Finanzamt</i> EU:C:2005:446 [19].</td></tr><tr><td>12</td><td><i>Broniowski v Poland</i> (Merits) (Judgment) [GC] ECtHR App No 31443/96 (22 June 2004) [41].</td></tr><tr><td>14</td><td>United Nations Convention on the Law of the Sea (opened for signature 10 December 1982, entered into force 16 November 1994) 1833 UNTS 3 (‘UNCLOS’) art 46.</td></tr><tr><td>15</td><td>UNCLOS, art 101.</td></tr><tr><td>29</td><td>Stevens (n 28) 125–26.</td></tr><tr><td>50</td><td>UNSC Res 1373 (28 September 2001) UN Doc S/RES/1373.</td></tr><tr><td>107</td><td><i>Tan v Lim</i> [2023] 2 MLJ 25 (CA) [34], [39], [43]–[47].</td></tr><tr><td>108</td><td><i>Tan</i> (n 107) [120]–[123].</td></tr><tr><td>109</td><td><i>State v A</i> [2025] 3 MLRH 100 (HC) [42], [45].</td></tr><tr><td>110</td><td><i>State v B</i> [2024] MLJU 600 (HC) [111]–[117].</td></tr><tr><td>113</td><td><i>Roe v Wade</i> 410 US 113, 120 (1973).</td></tr><tr><td>117</td><td>Child Act 2001 (Act 611) (‘CA 2001’) s 91(1)(g).</td></tr><tr><td>118</td><td>CA 2001, s 92.</td></tr><tr><td>119</td><td>Sample Regulations 2024, PU (A) 21/2024, reg 3(2).</td></tr><tr><td>120</td><td>Federal Constitution, art 5(1).</td></tr><tr><td>122</td><td>Regulation (EU) 2024/1083 [2024] OJ L 17.4.2024, art 5.</td></tr><tr><td>123</td><td><i>Example (A v B)</i> (Judgment) ICJ Case No 164 (30 April 2024) [55]–[73].</td></tr><tr><td>125</td><td><i>Prosecutor v X</i> (Decision) ICC-01/05-01/08 (15 June 2009) [1].</td></tr><tr><td>135</td><td><i>Rahim v Chan</i> (HC, WA-22-100-01/2024, 3 September 2024) [19].</td></tr><tr><td>143</td><td><i>Second v Third</i> (n 142) [137]; CA 2001, s 5(2); <i>Arrest Warrant</i> (n 1) [70].</td></tr></tbody></table>
+<h2 id="sec6">6　移除与来源</h2>
+<p>如需退回原版，先在 Word 重新选取原样式，再从 Jurism 的 Styles 删除本次安装的主样式。退出 Jurism 后如需清理模块，只删除本包提供的 8 个带 <code>-oscola5jm.csl</code> 后缀的同名文件。不要删除整个目录。</p>
+<p>本地 ID 使用保留域名 <code>local.invalid</code>，用于区分样式，不提供自动更新。基于 Arda Sezer 的社区样式与前一版 <code>oscola-5-jurism-revised.csl</code>，新增 CSL-M 法域选择、法院分类、原生段号及 Jurism 法律字段处理。原仓库许可见包内 LICENSE.md。原文件还注明 CC BY-SA 3.0，改编保留两处来源说明，并遵守原仓库的非商业使用条件。</p>
+<ul>
+<li><a href="https://www.law.ox.ac.uk/sites/default/files/2026-03/OSCOLA%205.pdf">牛津大学 OSCOLA 第五版全文</a>，参照 §§ 1.2–1.3、1.6–1.7、2.1、2.4–2.6、3.1–3.3、3.7、4.1–4.4。外国判例与立法的本地格式依据 §§ 2.6.1–2.6.2 处理。马来西亚规则为本地适配。</li>
+<li><a href="https://juris-m.github.io/z2csl/">Jurism 字段对照表</a>、<a href="https://juris-m.github.io/cslm-docs/">CSL-M 文档</a>、<a href="https://github.com/Juris-M/style-modules">Jurism 模块库</a>、<a href="https://github.com/Juris-M/zotero/tree/jurism-6.0.20/chrome/content/zotero/xpcom">Jurism 6.0.20 源码</a>。</li>
+<li><a href="https://github.com/hasezer/Oscola-5-EU-Law-csl">Arda Sezer 原项目</a>、<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>。</li>
+</ul>
+</main></body></html>
